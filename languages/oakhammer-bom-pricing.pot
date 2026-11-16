@@ -1,0 +1,702 @@
+# Copyright (C) 2026 Oakhammer Software LLC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Oakhammer BOM Pricing for WooCommerce 0.2.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oakhammer-bom-pricing\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-28T20:47:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: oakhammer-bom-pricing\n"
+
+#. Plugin Name of the plugin
+#: oakhammer-bom-pricing.php
+msgid "Oakhammer BOM Pricing for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: oakhammer-bom-pricing.php
+msgid "https://www.oakhammersoftware.com/bom-pricing/"
+msgstr ""
+
+#. Description of the plugin
+#: oakhammer-bom-pricing.php
+msgid "Build products from components, roll component costs up into a cost of goods, and push the resulting price to WooCommerce. When a component cost changes, every kit that uses it is recalculated."
+msgstr ""
+
+#. Author of the plugin
+#: oakhammer-bom-pricing.php
+msgid "Oakhammer Software LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: oakhammer-bom-pricing.php
+msgid "https://www.oakhammersoftware.com"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-columns.php:45
+#: includes/admin/class-ohbp-admin-columns.php:49
+msgid "BOM cost"
+msgstr ""
+
+#. translators: %d: count
+#: includes/admin/class-ohbp-admin-columns.php:91
+#, php-format
+msgid "%d needs update"
+msgid_plural "%d need update"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-ohbp-admin-help.php:40
+msgid "BOM Pricing help & feedback"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:52
+#: includes/admin/class-ohbp-admin-review.php:437
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:53
+#: includes/admin/class-ohbp-admin-notices.php:43
+msgid "Review prices"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:67
+msgid "Docs"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:68
+#: includes/admin/class-ohbp-admin-review.php:438
+msgid "Help & feedback"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:82
+msgid "BOM Pricing: help & feedback"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:86
+msgid "Guides"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:88
+msgid "User guide: parts, kits, variations, pricing rules"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:89
+msgid "Pro: automatic updates, bulk apply, history, CSV import"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:90
+msgid "Developers: hooks, data, WP-CLI, updating costs from other systems"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:91
+msgid "Bug rewards: a free month for bugs we can confirm"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:93
+msgid "Quick start"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:95
+msgid "Enter a Unit cost on each part you buy (General tab, or each variation's pricing fields)."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:96
+msgid "Open a product you build, go to BOM & Pricing, and add its parts and labor."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:97
+msgid "Pick a pricing rule, then tick \"Apply price\" and update the product."
+msgstr ""
+
+#. translators: %s: link to the review screen
+#: includes/admin/class-ohbp-admin-help.php:102
+#, php-format
+msgid "When a part cost changes, affected products show up on %s."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-help.php:103
+msgid "WooCommerce → BOM Pricing"
+msgstr ""
+
+#. translators: %d: count
+#: includes/admin/class-ohbp-admin-notices.php:41
+#, php-format
+msgid "A component cost changed and %d BOM-priced item no longer matches its computed price."
+msgid_plural "Component costs changed and %d BOM-priced items no longer match their computed price."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-ohbp-admin-product.php:63
+msgid "Search by name or SKU…"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:64
+#: includes/admin/class-ohbp-admin-product.php:305
+msgid "no cost"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:65
+#: includes/admin/class-ohbp-admin-product.php:295
+msgid "sub-assembly"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:66
+msgid "Manual — no price is computed"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:67
+msgid "margin"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:68
+msgid "below cost"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:90
+#: includes/admin/class-ohbp-admin-product.php:115
+#: includes/admin/class-ohbp-admin-product.php:239
+msgid "Unit cost"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:93
+msgid "What one of these costs you. Used when this item is a component in a BOM. Ignored if this product has its own BOM."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:119
+msgid "What this specific variation costs you, when it is used as a component."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:136
+msgid "BOM & Pricing"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:157
+msgid "Bill of materials"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:158
+msgid "Shared lines — included in every variation"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:159
+msgid "Put parts every variation uses here (common parts, packaging, labor). Add the parts that differ, such as a size- or color-specific part, on each variation under Variations → BOM & pricing."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:164
+#: includes/admin/class-ohbp-admin-product.php:209
+msgid "Pricing rule"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:171
+#: includes/admin/class-ohbp-admin-review.php:319
+msgid "Apply price"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:173
+msgid "Set the regular price to the computed price when I update this product"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:174
+msgid "Set every BOM-priced variation's regular price to its computed price when I update this product"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:201
+msgid "BOM & pricing"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:206
+msgid "Parts specific to this variation. Shared lines from the BOM & Pricing tab are added automatically."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:215
+msgid "Set this variation's regular price to the computed price when saved"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:237
+msgid "Component"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:238
+msgid "Qty"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:240
+msgid "Extended"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:254
+msgid "Add component"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:255
+msgid "Add labor / other cost"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:298
+msgid "missing"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:300
+msgid "edit"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:307
+#: includes/admin/class-ohbp-admin-product.php:319
+msgid "Remove line"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:315
+msgid "Labor, packaging, freight…"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:336
+msgid "Same as product"
+msgstr ""
+
+#. translators: %s: default rule description
+#: includes/admin/class-ohbp-admin-product.php:338
+#, php-format
+msgid "Store default (%s)"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:343
+msgid "Price by"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:352
+msgid "Value"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:356
+msgid "Rounding"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:379
+msgid "Rolled-up cost"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:383
+msgid "Computed price"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:388
+msgid "Current regular price"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-product.php:439
+msgid "Used as a component in"
+msgstr ""
+
+#. translators: %s: component labels
+#: includes/admin/class-ohbp-admin-product.php:453
+#, php-format
+msgid "(uses %s)"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:66
+msgid "Product"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:67
+msgid "Rule"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:68
+msgid "Cost"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:69
+msgid "Computed"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:70
+msgid "Current"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:71
+msgid "Change"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:72
+msgid "Margin"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:73
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:99
+msgid "All"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:100
+msgid "Needs attention"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:101
+#: includes/class-ohbp-push.php:75
+msgid "In sync"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:102
+#: includes/class-ohbp-pricing.php:213
+#: includes/class-ohbp-push.php:79
+msgid "Manual"
+msgstr ""
+
+#. translators: 1: component, 2: old cost, 3: new cost
+#: includes/admin/class-ohbp-admin-review.php:237
+#, php-format
+msgid "%1$s cost changed %2$s → %3$s"
+msgstr ""
+
+#. translators: %s: item label
+#: includes/admin/class-ohbp-admin-review.php:244
+#, php-format
+msgid "BOM changed on %s"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:266
+msgid "store default"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:267
+msgid "product"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:268
+msgid "variation"
+msgstr ""
+
+#. translators: %s: sale price
+#: includes/admin/class-ohbp-admin-review.php:279
+#, php-format
+msgid "sale %s"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:329
+msgid "Every BOM-priced item matches its computed price."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:332
+msgid "No BOM-priced products yet. Open a product, go to the BOM & Pricing tab, and add components."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:358
+#: includes/admin/class-ohbp-admin-review.php:359
+#: includes/admin/class-ohbp-admin-review.php:436
+#: includes/class-ohbp-settings.php:110
+#: includes/class-ohbp-settings.php:134
+msgid "BOM Pricing"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:384
+msgid "You are not allowed to change this price."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:441
+msgid "Every product and variation priced from a bill of materials. \"Computed\" is what the pricing rule gives from today's component costs; \"Current\" is the regular price customers see."
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-review.php:447
+msgid "Search"
+msgstr ""
+
+#. translators: %d: number of prices
+#: includes/admin/class-ohbp-admin-review.php:465
+#, php-format
+msgid "%d price updated."
+msgid_plural "%d prices updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: product id
+#: includes/class-ohbp-bom.php:271
+#, php-format
+msgid "Missing product #%d"
+msgstr ""
+
+#. translators: %s: component label
+#: includes/class-ohbp-cost.php:123
+#, php-format
+msgid "Circular BOM: %s contains this item. It was counted as zero."
+msgstr ""
+
+#. translators: %s: component label
+#: includes/class-ohbp-cost.php:127
+#, php-format
+msgid "%s no longer exists. Remove or replace this line."
+msgstr ""
+
+#. translators: %s: component label
+#: includes/class-ohbp-cost.php:140
+#, php-format
+msgid "%s has no cost entered."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:63
+msgid "Bug report"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:64
+msgid "Feature request"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:65
+msgid "Question"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:113
+msgid "Please list the steps to reproduce the problem."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:116
+msgid "Please enter the email address we should reply to. We need it to confirm the report and send any reward."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:120
+msgid "Please add some details."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:123
+msgid "That email address doesn't look right."
+msgstr ""
+
+#. translators: %s: report ID
+#: includes/class-ohbp-feedback.php:369
+#, php-format
+msgid "Thanks, your report was sent. Your report ID is %s. We'll reply within one business day."
+msgstr ""
+
+#. translators: %s: report ID
+#: includes/class-ohbp-feedback.php:377
+#, php-format
+msgid "This site could not send email. Use the button to send report %s from your own email app instead."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:380
+msgid "Open in my email app"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:382
+msgid "Please fix the highlighted fields and send again."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:386
+msgid "Report a bug, suggest a feature or ask a question"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:390
+msgid "What is this?"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:399
+msgid "Bug reports we can confirm earn a free month."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:400
+msgid "See the rules"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:403
+msgid "Steps to reproduce"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:403
+msgid "1. Go to ...  2. Click ...  3. ..."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:404
+msgid "What you expected to happen"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:405
+msgid "What happened instead"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:405
+msgid "Include any error message you saw."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:409
+msgid "Details"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:409
+msgid "For a feature: what would it let you do? For a question: what are you trying to do?"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:412
+msgid "Your email (we reply here)"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:417
+msgid "Include diagnostic info (helps us reproduce bugs)"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:420
+msgid "What diagnostic info includes"
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:426
+msgid "No customer, order or product data, and no license or API keys, are sent."
+msgstr ""
+
+#: includes/class-ohbp-feedback.php:428
+msgid "Send to Oakhammer"
+msgstr ""
+
+#. translators: %s: percent
+#: includes/class-ohbp-pricing.php:202
+#, php-format
+msgid "Markup %s%%"
+msgstr ""
+
+#. translators: %s: percent
+#: includes/class-ohbp-pricing.php:206
+#, php-format
+msgid "Margin %s%%"
+msgstr ""
+
+#. translators: %s: amount
+#: includes/class-ohbp-pricing.php:210
+#, php-format
+msgid "Cost + %s"
+msgstr ""
+
+#. translators: 1: sale price, 2: cost
+#: includes/class-ohbp-push.php:51
+#, php-format
+msgid "Sale price %1$s is below cost %2$s."
+msgstr ""
+
+#: includes/class-ohbp-push.php:76
+msgid "Needs update"
+msgstr ""
+
+#: includes/class-ohbp-push.php:77
+msgid "Below cost"
+msgstr ""
+
+#: includes/class-ohbp-push.php:78
+msgid "No price set"
+msgstr ""
+
+#: includes/class-ohbp-push.php:97
+msgid "Not a BOM-priced item."
+msgstr ""
+
+#: includes/class-ohbp-push.php:108
+msgid "Pricing rule is manual; nothing to push."
+msgstr ""
+
+#: includes/class-ohbp-settings.php:71
+msgid "Markup % on cost"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:72
+msgid "Target margin %"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:73
+msgid "Cost + fixed amount"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:74
+msgid "Manual (show cost only, never push)"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:85
+msgid "No rounding"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:86
+msgid "Up to .99 (e.g. 1,234.99)"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:87
+msgid "Up to whole number"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:88
+msgid "Up to next 5"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:89
+msgid "Up to next 10"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:90
+msgid "Up to next 25"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:91
+msgid "Up to next 10, minus .01 (e.g. 1,239.99)"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:127
+msgid "WooCommerce Cost of Goods Sold is enabled on this store."
+msgstr ""
+
+#: includes/class-ohbp-settings.php:128
+msgid "WooCommerce Cost of Goods Sold is not enabled (WooCommerce > Settings > Advanced > Features), so the BOM Pricing unit cost field is used."
+msgstr ""
+
+#: includes/class-ohbp-settings.php:136
+msgid "Store-wide defaults. Every product and variation can override the pricing rule on its BOM tab."
+msgstr ""
+
+#: includes/class-ohbp-settings.php:140
+msgid "Default pricing rule"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:147
+msgid "Default rule value"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:148
+msgid "Percent for markup and margin, currency amount for cost + fixed."
+msgstr ""
+
+#: includes/class-ohbp-settings.php:158
+msgid "Default rounding"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:165
+msgid "Component cost source"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:170
+msgid "BOM Pricing unit cost field"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:171
+msgid "WooCommerce Cost of Goods field"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:176
+msgid "Write rolled-up cost to WooCommerce Cost of Goods"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:177
+msgid "Keeps WooCommerce's own cost field (and its margin reports) in step with the BOM. Only applies when the feature is enabled."
+msgstr ""
+
+#: includes/class-ohbp-settings.php:183
+msgid "Apply computed price on save"
+msgstr ""
+
+#: includes/class-ohbp-settings.php:184
+msgid "Pre-tick \"Set regular price to the computed price\" when editing a product."
+msgstr ""
+
+#: oakhammer-bom-pricing.php:77
+msgid "Oakhammer BOM Pricing needs WooCommerce to be installed and active."
+msgstr ""

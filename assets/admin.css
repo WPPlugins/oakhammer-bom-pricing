@@ -1,0 +1,100 @@
+/* Oakhammer BOM Pricing — admin */
+.ohbp-panel .ohbp-section { padding: 4px 0 12px; }
+.ohbp-h { margin: 12px 12px 6px; font-size: 13px; }
+.ohbp-help { margin: 0 12px 8px; color: #646970; }
+.ohbp-lines { margin: 0 12px; }
+.ohbp-lines-table { border-collapse: collapse; }
+.ohbp-lines-table th { font-weight: 600; font-size: 12px; padding: 6px 8px; }
+.ohbp-lines-table td { padding: 6px 8px; vertical-align: top; }
+.ohbp-lines-table tbody tr { border-top: 1px solid #f0f0f1; }
+.ohbp-col-handle { width: 16px; }
+.ohbp-handle { cursor: move; color: #a7aaad; letter-spacing: -3px; user-select: none; }
+.ohbp-col-qty { width: 70px; }
+.ohbp-col-unit { width: 110px; }
+.ohbp-col-ext { width: 110px; text-align: right; font-variant-numeric: tabular-nums; }
+.ohbp-col-remove { width: 24px; text-align: right; }
+.ohbp-lines-table input.ohbp-qty,
+.ohbp-lines-table input.ohbp-unit-input,
+.ohbp-lines-table input.ohbp-label { width: 100% !important; float: none !important; margin: 0; }
+.ohbp-lines-total { font-weight: 600; }
+.ohbp-line-meta { margin-top: 4px; font-size: 12px; color: #50575e; display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.ohbp-attrs { color: #1d2327; font-weight: 500; }
+.ohbp-sku { color: #646970; }
+.ohbp-tag { background: #f0f6fc; color: #0a4b78; border-radius: 3px; padding: 0 6px; }
+.ohbp-tag-warn { background: #fcf0f1; color: #8a2424; }
+.ohbp-warn { color: #b32d2e; font-style: normal; }
+.ohbp-remove { background: none; border: 0; color: #b32d2e; font-size: 18px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+.ohbp-add { padding-top: 10px !important; }
+.ohbp-add .button { margin-right: 6px; }
+.ohbp-opt-name { font-weight: 600; }
+.ohbp-opt-sub { font-size: 12px; opacity: .8; }
+
+.ohbp-summary { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 12px; padding: 12px; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 4px; }
+.ohbp-summary-cell { min-width: 150px; flex: 1 1 150px; }
+.ohbp-summary-label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: #646970; }
+.ohbp-summary-value { display: block; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.ohbp-summary-sub { display: block; font-size: 12px; color: #50575e; min-height: 1em; }
+.ohbp-warnings { flex-basis: 100%; margin: 4px 0 0; color: #8a2424; }
+.ohbp-warnings li { margin: 0; }
+.ohbp-where-used ul { margin: 0 12px; list-style: disc inside; }
+.ohbp-muted { color: #646970; }
+
+/* Variation panel */
+.ohbp-variation { clear: both; border-top: 1px solid #eee; margin-top: 8px; padding-top: 4px; }
+.ohbp-variation-toggle { margin: 6px 0; }
+.ohbp-variation-toggle .button-link { font-weight: 600; text-decoration: none; }
+.ohbp-variation-toggle .button-link::before { content: "\25B8"; display: inline-block; width: 1em; transition: transform .1s; }
+.ohbp-variation.is-open .ohbp-variation-toggle .button-link::before { transform: rotate(90deg); }
+.ohbp-variation-badge { font-weight: 400; color: #50575e; margin-left: 6px; }
+.ohbp-variation-body { display: none; }
+.ohbp-variation.is-open .ohbp-variation-body { display: block; }
+.ohbp-variation .ohbp-lines, .ohbp-variation .ohbp-help, .ohbp-variation .ohbp-summary { margin-left: 0; margin-right: 0; }
+.ohbp-variation .ohbp-rule-wrap { margin: 10px 0; }
+.ohbp-variation .ohbp-rule { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.ohbp-variation .ohbp-rule .form-field { margin: 4px 0; padding: 0 !important; }
+.ohbp-variation .ohbp-rule label { display: block; float: none; margin: 0 0 2px; width: auto; }
+.ohbp-variation .ohbp-where-used ul { margin: 0; }
+.ohbp-variation .ohbp-where-used .ohbp-h { margin-left: 0; }
+.ohbp-push-label { display: block; margin: 8px 0; }
+
+/* Review screen */
+.ohbp-review .column-cost, .ohbp-review .column-computed, .ohbp-review .column-current, .ohbp-review .column-diff { text-align: right; font-variant-numeric: tabular-nums; width: 110px; }
+.ohbp-review .column-margin { width: 90px; text-align: right; }
+.ohbp-review .column-status { width: 120px; }
+.ohbp-review .column-actions { width: 90px; }
+.ohbp-review .ohbp-variant { display: block; color: #1d2327; }
+.ohbp-review .ohbp-sub { display: block; color: #646970; font-size: 12px; }
+.ohbp-status { display: inline-block; border-radius: 10px; padding: 1px 8px; font-size: 12px; background: #f0f0f1; }
+.ohbp-status-in_sync { background: #edfaef; color: #005c12; }
+.ohbp-status-drift { background: #fcf9e8; color: #6e4c00; }
+.ohbp-status-below_cost { background: #fcf0f1; color: #8a2424; }
+.ohbp-status-unpriced { background: #f0f6fc; color: #0a4b78; }
+.ohbp-diff-up { color: #005c12; }
+.ohbp-diff-down { color: #8a2424; }
+.ohbp-trigger { display: block; font-size: 12px; color: #6e4c00; }
+
+/* Product list column */
+.column-ohbp { width: 120px; }
+.column-ohbp .ohbp-col-cost { font-variant-numeric: tabular-nums; }
+
+/* Layout fixes: keep the lines table inside its panel and stack meta under the picker. */
+.ohbp-lines { max-width: 100%; }
+.ohbp-lines-table { table-layout: fixed; width: 100%; }
+.ohbp-lines-table .ohbp-col-item { width: auto; }
+.ohbp-lines-table .ohbp-col-qty { width: 64px; }
+.ohbp-lines-table .ohbp-col-unit, .ohbp-lines-table .ohbp-col-ext { width: 96px; }
+.ohbp-lines-table .ohbp-col-item .select2-container { display: block; width: 100% !important; max-width: 100%; }
+.ohbp-lines-table .ohbp-line-meta { clear: both; }
+.ohbp-lines-table tfoot .ohbp-add { white-space: normal; }
+.ohbp-lines-table input.ohbp-qty, .ohbp-lines-table input.ohbp-unit-input, .ohbp-lines-table input.ohbp-label { box-sizing: border-box; min-width: 0; max-width: 100%; }
+.ohbp-lines-table td { overflow: hidden; }
+
+/* Help & feedback */
+.ohbp-help-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-top: 12px; }
+.ohbp-help-grid .card { max-width: none; margin: 0; }
+.ohbp-help-grid ul, .ohbp-help-grid ol { margin-left: 1.4em; }
+.ohbp-help-grid ul { list-style: disc; }
+/* WooCommerce sizes variation inputs with ID-scoped !important rules; match their specificity. */
+#woocommerce-product-data .ohbp-lines-table input.ohbp-qty,
+#woocommerce-product-data .ohbp-lines-table input.ohbp-unit-input,
+#woocommerce-product-data .ohbp-lines-table input.ohbp-label { width: 100% !important; max-width: 100% !important; min-width: 0 !important; box-sizing: border-box !important; }
