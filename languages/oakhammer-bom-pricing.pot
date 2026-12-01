@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Oakhammer BOM Pricing for WooCommerce 0.2.2\n"
+"Project-Id-Version: Oakhammer BOM Pricing for WooCommerce 0.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oakhammer-bom-pricing\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-28T20:47:59+00:00\n"
+"POT-Creation-Date: 2026-12-01T19:09:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: oakhammer-bom-pricing\n"
@@ -62,7 +62,7 @@ msgid "Settings"
 msgstr ""
 
 #: includes/admin/class-ohbp-admin-help.php:53
-#: includes/admin/class-ohbp-admin-notices.php:43
+#: includes/admin/class-ohbp-admin-notices.php:50
 msgid "Review prices"
 msgstr ""
 
@@ -126,12 +126,21 @@ msgid "WooCommerce → BOM Pricing"
 msgstr ""
 
 #. translators: %d: count
-#: includes/admin/class-ohbp-admin-notices.php:41
+#: includes/admin/class-ohbp-admin-notices.php:48
 #, php-format
 msgid "A component cost changed and %d BOM-priced item no longer matches its computed price."
 msgid_plural "Component costs changed and %d BOM-priced items no longer match their computed price."
 msgstr[0] ""
 msgstr[1] ""
+
+#: includes/admin/class-ohbp-admin-notices.php:52
+#: includes/class-ohbp-upsell.php:160
+msgid "Dismiss"
+msgstr ""
+
+#: includes/admin/class-ohbp-admin-notices.php:62
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
 
 #: includes/admin/class-ohbp-admin-product.php:63
 msgid "Search by name or SKU…"
@@ -417,6 +426,26 @@ msgid_plural "%d prices updated."
 msgstr[0] ""
 msgstr[1] ""
 
+#. translators: %d: number of prices that need updating
+#: includes/admin/class-ohbp-tips.php:127
+#, php-format
+msgid "Apply all %d at once with Pro bulk apply."
+msgid_plural "Apply all %d at once with Pro bulk apply."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of prices that need updating
+#: includes/admin/class-ohbp-tips.php:137
+#, php-format
+msgid "%d price needs updating. Pro can apply cost changes automatically, with a safety limit."
+msgid_plural "%d prices need updating. Pro can apply cost changes automatically, with a safety limit."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-ohbp-tips.php:179
+msgid "See how many of this kit you can still build from parts on hand, and which part runs out first, with Business."
+msgstr ""
+
 #. translators: %d: product id
 #: includes/class-ohbp-bom.php:271
 #, php-format
@@ -697,6 +726,28 @@ msgstr ""
 msgid "Pre-tick \"Set regular price to the computed price\" when editing a product."
 msgstr ""
 
-#: oakhammer-bom-pricing.php:77
+#: includes/class-ohbp-upsell.php:161
+msgid "Don't show tips like this"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-ohbp-upsell.php:177
+#, php-format
+msgid "Try Pro free for %d days"
+msgstr ""
+
+#: includes/class-ohbp-upsell.php:179
+msgid "See what Business adds"
+msgstr ""
+
+#: includes/class-ohbp-upsell.php:179
+msgid "See what Pro adds"
+msgstr ""
+
+#: includes/class-ohbp-upsell.php:296
+msgid "That link has expired. Go back and try again."
+msgstr ""
+
+#: oakhammer-bom-pricing.php:79
 msgid "Oakhammer BOM Pricing needs WooCommerce to be installed and active."
 msgstr ""

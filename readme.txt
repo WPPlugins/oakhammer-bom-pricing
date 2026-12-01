@@ -4,7 +4,7 @@ Tags: product bundles, kits, cost of goods, composite products, pricing
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.3
+Stable tag: 0.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,11 +27,15 @@ Give each product a bill of materials (BOM): the parts, labor and packaging that
 * **Works with WooCommerce Cost of Goods.** Read component costs from WooCommerce's own cost field, and write rolled-up costs back to it so its margin reports are right.
 * **WP-CLI.** `wp ohbp list`, `wp ohbp rollup`, `wp ohbp set-cost`, `wp ohbp set-bom`, `wp ohbp push`.
 
-= Pro and Business =
+= Free vs Pro vs Business =
 
-[BOM Pricing Pro](https://www.oakhammersoftware.com/bom-pricing/) adds automatic price updates when a component cost changes (with a max-change guard and an optional "only raise prices" rule), bulk apply on the review screen, a full cost and price change history, and CSV cost import by SKU.
+**Free (this plugin, fully functional):** bills of materials on any product or variation, sub-assemblies, cost roll-up, pricing rules with rounding, cascade when a part cost changes, the review screen, apply price one item at a time, WooCommerce Cost of Goods support, WP-CLI.
 
-The Business plan adds BOM-aware stock: how many more of each kit you can build from parts on hand and which part runs out first, part usage that counts parts consumed by kit sales, a reorder list ranked by what runs out first (with supplier lead times and suggested order quantities), and optional automatic part stock reduction when a kit sells.
+**[Pro](https://www.oakhammersoftware.com/bom-pricing/#pricing)** (separate add-on) adds automatic price updates when a component cost changes (with a max-change safety limit and an optional "only raise prices" rule), bulk apply on the review screen, a full cost and price change history, and CSV cost import by SKU. Pro has a 14-day free trial, no card needed.
+
+**[Business](https://www.oakhammersoftware.com/bom-pricing/#pricing)** adds everything in Pro plus BOM-aware stock: how many more of each kit you can build from parts on hand and which part runs out first, part usage that counts parts consumed by kit sales, a reorder list ranked by what runs out first (with supplier lead times and suggested order quantities), and optional automatic part stock reduction when a kit sells.
+
+Now and then BOM Pricing shows a one-line tip on its own screens when Pro or Business would help with what you're doing (for example, when several prices need updating). Each tip can be dismissed, and "Don't show tips like this" turns them all off. Tips never appear on other admin screens and never once you have the plan they mention.
 
 = Documentation =
 
@@ -85,6 +89,10 @@ It's kept. Define `OHBP_REMOVE_ALL_DATA` as true in wp-config.php before deletin
 
 == Changelog ==
 
+= 0.2.4 =
+* Upgrade tips: a dismissible one-line tip on BOM Pricing's own screens when Pro or Business would help (several prices to update, a long review list, a kit whose parts keep stock). "Don't show tips like this" turns them off. Never shown on other screens or once you have that plan.
+* Readme: Free vs Pro vs Business comparison.
+
 = 0.2.3 =
 * The "prices no longer match" notice now shows only on the Products screens and can be dismissed (it comes back only when the number of out-of-date prices changes).
 * No redirect after activation and no deactivation survey; the optional usage-data opt-in is offered on the plugin's own screen.
@@ -113,6 +121,9 @@ It's kept. Define `OHBP_REMOVE_ALL_DATA` as true in wp-config.php before deletin
 * First release.
 
 == Upgrade Notice ==
+
+= 0.2.4 =
+Adds dismissible upgrade tips on BOM Pricing's own screens. No changes to your BOMs or prices.
 
 = 0.2.3 =
 Quieter admin: the price notice is limited to the Products screens and can be dismissed.

@@ -24,3 +24,4 @@ delete_option( 'ohbp_settings' );
 delete_option( 'ohbp_db_version' );
 delete_option( 'ohbp_attention' );
 delete_metadata( 'user', 0, 'ohbp_attention_dismissed', '', true );
+delete_metadata( 'user', 0, 'ohbp_upsell_dismissed', '', true );

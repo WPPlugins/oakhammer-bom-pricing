@@ -3,7 +3,7 @@
  * Plugin Name:       Oakhammer BOM Pricing for WooCommerce
  * Plugin URI:        https://www.oakhammersoftware.com/bom-pricing/
  * Description:       Build products from components, roll component costs up into a cost of goods, and push the resulting price to WooCommerce. When a component cost changes, every kit that uses it is recalculated.
- * Version:           0.2.3
+ * Version:           0.2.4
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OHBP_VERSION', '0.2.3' );
+define( 'OHBP_VERSION', '0.2.4' );
 define( 'OHBP_DB_VERSION', '1' );
 define( 'OHBP_FILE', __FILE__ );
 define( 'OHBP_DIR', plugin_dir_path( __FILE__ ) );
@@ -36,6 +36,8 @@ require_once OHBP_DIR . 'includes/class-ohbp-push.php';
 require_once OHBP_DIR . 'includes/class-ohbp-cascade.php';
 require_once OHBP_DIR . 'includes/class-ohbp-freemius.php';
 require_once OHBP_DIR . 'includes/class-ohbp-feedback.php';
+require_once OHBP_DIR . 'includes/class-ohbp-upsell.php';
+require_once OHBP_DIR . 'includes/admin/class-ohbp-tips.php';
 
 register_activation_hook( __FILE__, array( 'OHBP_Install', 'activate' ) );
 
@@ -103,6 +105,7 @@ function ohbp_bootstrap() {
 		OHBP_Admin_Columns::init();
 		OHBP_Admin_Notices::init();
 		OHBP_Admin_Help::init();
+		OHBP_Tips::init();
 	}
 
 	if ( defined( 'WP_CLI' ) && WP_CLI ) {
